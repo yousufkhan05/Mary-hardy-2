@@ -142,7 +142,6 @@ li,
 
 .text {
     color: #757575;
-    max-width: 500px;
     line-height: 26px;
 }
 
@@ -196,7 +195,7 @@ li,
     text-align: center;
     margin-left: auto;
     margin-right: auto;
-    width: 100%;
+    width: 95%;
 }
 
 .about-info {
@@ -281,6 +280,7 @@ li,
 .Resume-cart{
     border-bottom: #757575 1px solid;
     margin-bottom: 30px;
+    width: 500px;
 }
 
 .resume-subtitle{
@@ -292,7 +292,68 @@ li,
     margin-top: 10px;
 }
 
+.resume-cart-title{
+    font-size: 25px;
+    font-weight: bold;
+    color: #474747;
+    margin-bottom: 10px;
+}
+
+.resume-text{
+    font-size: 16px;
+    font-weight: 500;
+    color: #757575;
+    margin-bottom: 25px;
+    width: 450px;
+}
 .resume-btn{
     text-align: center;
 }
 /* A summary of My Resume Section End //////////////*/
+
+/* Footer Section Start //////////////*/
+
+footer {
+    background-color: #FFF8F3;
+    margin-top: 123px;
+    padding-top: 120px;
+    padding-bottom: 120px;
+}
+
+.footer{
+    display:flex; 
+    justify-content: space-between;
+}
+
+
+.footer-text{
+font-size: 16px;
+font-weight: 500;
+color: #474747;
+width: 500px;
+margin-top: 20px;
+margin-bottom: 30px;
+}
+
+.footer-icon{
+    display: flex;
+    gap: 24px;
+}
+
+form{
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+
+input{
+    padding: 18px 300px 18px 30px;
+    border: none;
+}
+
+textarea{
+    height: 170px;
+    border: none;
+}
+/* Footer Section End //////////////*/
