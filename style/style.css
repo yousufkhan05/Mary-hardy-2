@@ -1,83 +1,80 @@
 /* font link */
 .open-sans-font {
-    font-family: "Open Sans", sans-serif;
-    font-optical-sizing: auto;
-    font-style: normal;
-    font-variation-settings:
-        "wdth" 100;
+  font-family: "Open Sans", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-variation-settings: "wdth" 100;
 }
 
 /* Global style */
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 .container {
-    max-width: 1140px;
-    margin: 0 auto;
-
+  max-width: 1140px;
+  margin: 0 auto;
 }
-
 
 /* Primary color */
 .primary-color {
-    color: #FD6E0A;
+  color: #fd6e0a;
 }
 
 /* Text color */
 .dark1 {
-    color: #181818;
+  color: #181818;
 }
 
 .dark2 {
-    color: #474747;
+  color: #474747;
 }
 
 .dark3 {
-    color: #757575;
+  color: #757575;
 }
 
 /* background color */
 .bg-color {
-    background-color: #FFF8F3;
+  background-color: #fff8f3;
 }
 
 .bg-color2 {
-    background-color: #FFFFFF;
+  background-color: #ffffff;
 }
 
 /* primary button */
 .btn {
-    background-color: #FD6E0A;
-    color: #FFFFFF;
-    font-size: 16px;
-    font-weight: bold;
-    border-radius: 5px;
-    padding: 16px 30px;
-    border: none;
-    cursor: pointer;
+  background-color: #fd6e0a;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: bold;
+  border-radius: 5px;
+  padding: 16px 30px;
+  border: none;
+  cursor: pointer;
 }
 
 /* section title */
 .title {
-    font-weight: bold;
-    font-size: 35px;
-    color: #181818;
+  font-weight: bold;
+  font-size: 35px;
+  color: #181818;
 }
 
 /* body Text */
 .text {
-    font-size: 18px;
-    font-weight: 500;
-    color: #757575;
+  font-size: 18px;
+  font-weight: 500;
+  color: #757575;
 }
 
 .flex {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 }
 
 /* Global section end /////////////////*/
@@ -85,275 +82,319 @@
 /* header section Start //////////////*/
 /* Header Background & Sizing */
 .header {
-    background-color: #FFF8F3;
-    padding-top: 50px;
-    background-image: url(../images/header_bg.png), url(../images/developer.png);
-    background-repeat: no-repeat;
-    background-position: right bottom, left center;
+  background-color: #fff8f3;
+  padding-top: 50px;
+  background-image: url(../images/header_bg.png), url(../images/developer.png);
+  background-repeat: no-repeat;
+  background-position:
+    right bottom,
+    left center;
 }
 
 /* Navbar Flex Alignment */
 .navbar {
-    margin-top: 0px;
-    justify-content: space-between;
-    /* লোগো বামে এবং মেনু ডানে পাঠাতে */
-    align-items: center;
+  margin-top: 0px;
+  justify-content: space-between;
+  /* লোগো বামে এবং মেনু ডানে পাঠাতে */
+  align-items: center;
 }
 
 .mary {
-    font-size: 45px;
-    font-weight: 800;
-    /* extra-bold এর সঠিক ভ্যালু */
+  font-size: 45px;
+  font-weight: 800;
+  /* extra-bold এর সঠিক ভ্যালু */
 }
 
 li,
 .nav-btn {
-    list-style: none;
-    margin-left: 30px;
-    cursor: pointer;
+  list-style: none;
+  margin-left: 30px;
+  cursor: pointer;
 }
 
 /* Hero Section Layout */
 .container.flex {
-    justify-content: space-between;
-    align-items: center;
+  justify-content: space-between;
+  align-items: center;
 }
 
 .header-content {
-    display: flex;
-    flex-direction: column;
-    width: 50%;
+  display: flex;
+  flex-direction: column;
+  width: 50%;
 }
 
 .hero-title {
-    font-size: 45px;
-    font-weight: 600;
-    color: #181818;
+  font-size: 45px;
+  font-weight: 600;
+  color: #181818;
 }
 
 /* Merged .mary-hardy classes */
 .mary-hardy {
-    font-size: 85px;
-    font-weight: bold;
-    color: #181818;
-    margin-top: 5px;
-    margin-bottom: 20px;
+  font-size: 85px;
+  font-weight: bold;
+  color: #181818;
+  margin-top: 5px;
+  margin-bottom: 20px;
 }
 
 .text {
-    color: #757575;
-    line-height: 26px;
+  color: #757575;
+  line-height: 26px;
 }
 
 /* Hero Image Layout */
 .hero-img {
-    width: 50%;
-    display: flex;
-    justify-content: flex-end;
+  width: 50%;
+  display: flex;
+  justify-content: flex-end;
 }
 
 .hero-img img {
-    width: 100%;
-    max-width: 584px;
-    height: auto;
+  width: 100%;
+  max-width: 584px;
+  height: auto;
 }
 
 /* Buttons */
 .hero-btns {
-    display: flex;
-    margin-top: 30px;
-    gap: 30px;
+  display: flex;
+  margin-top: 30px;
+  gap: 30px;
 }
 
 .hero-btn2 {
-    background-color: transparent;
-    border: 2px solid #FD6E0A;
-    color: #FD6E0A;
+  background-color: transparent;
+  border: 2px solid #fd6e0a;
+  color: #fd6e0a;
 }
-
 
 /* About Section Start //////////////*/
 .about-container {
-    background-color: #FFF8F3;
-    margin-top: 130px;
-    border-radius: 10px;
-    padding: 130px 156px;
+  background-color: #fff8f3;
+  margin-top: 130px;
+  border-radius: 10px;
+  padding: 130px 156px;
 }
 
 .about {
-
-    background-color: white;
-    border-radius: 10px;
-    border: 1px solid #181818;
-    padding: 0;
-    text-align: center;
+  background-color: white;
+  border-radius: 10px;
+  border: 1px solid #181818;
+  padding: 0;
+  text-align: center;
 }
 
 .about-text {
-    margin-top: 30px;
-    margin-bottom: 30px;
-    text-align: center;
-    margin-left: auto;
-    margin-right: auto;
-    width: 95%;
+  margin-top: 30px;
+  margin-bottom: 30px;
+  text-align: center;
+  margin-left: auto;
+  margin-right: auto;
+  width: 95%;
 }
 
 .about-info {
-    display: flex;
-    justify-content: space-around;
+  display: flex;
+  justify-content: space-around;
 }
 
 .item-title {
-    font-size: 18px;
-    font-weight: normal;
-    color: #757575;
+  font-size: 18px;
+  font-weight: normal;
+  color: #757575;
 }
 
 .item-info {
-    font-size: 18px;
-    font-weight: semibold;
-    color: #181818;
+  font-size: 18px;
+  font-weight: semibold;
+  color: #181818;
 }
 
 /* About Section end //////////////*/
 
-
 /* What I Do Section start //////////////*/
 .what-i-do-content {
-    text-align: center;
-    margin: 130px auto 50px auto;
-    width: 70%;
-    display: flex;
-    flex-direction: column;
-    gap: 30px;
-
+  text-align: center;
+  margin: 130px auto 50px auto;
+  width: 70%;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
 }
 
 .what-i-do-cards {
-    gap: 20px;
+  gap: 20px;
 }
 
 .what-i-do-card {
-    background-color: #f7f5f3;
-    border-radius: 5px;
-    padding: 30px;
+  background-color: #f7f5f3;
+  border-radius: 5px;
+  padding: 30px;
 }
 
 .card-title {
-    font-size: 20px;
-    font-weight: bold;
-    color: #181818;
-    margin-top: 30px;
-    margin-bottom: 20px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #181818;
+  margin-top: 30px;
+  margin-bottom: 20px;
 }
 
 .card-text {
-    font-size: 16px;
-    font-weight: 500;
-    color: #757575;
+  font-size: 16px;
+  font-weight: 500;
+  color: #757575;
 }
 /* What I Do Section end //////////////*/
 
 /* A summary of My Resume Section Start //////////////*/
 
-.resume-content{
-    margin-top: 220px;
-    text-align: center;
-    display: flex;
-    flex-direction: column;
-    gap: 26px;
-    margin-bottom: 30px;
+.resume-content {
+  margin-top: 220px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 26px;
+  margin-bottom: 30px;
 }
 
-.title-2{
-    font-size: 30px;
-    font-weight: bold;
-    color: #474747;
+.title-2 {
+  font-size: 30px;
+  font-weight: bold;
+  color: #474747;
 }
 
-.resume-items{
-    display: flex;
-    gap: 30px;
-    margin-bottom: 30px;
+.resume-items {
+  display: flex;
+  gap: 30px;
+  margin-bottom: 30px;
 }
 
-.Resume-cart{
-    border-bottom: #757575 1px solid;
-    margin-bottom: 30px;
-    width: 500px;
+.Resume-cart {
+  border-bottom: #757575 1px solid;
+  margin-bottom: 30px;
+  width: 500px;
 }
 
-.resume-subtitle{
-    font-size: 16px;
-    font-weight: semibold;
-    color: #757575;
-    margin-bottom: 10px;
-    margin-bottom: 20px;
-    margin-top: 10px;
+.resume-subtitle {
+  font-size: 16px;
+  font-weight: semibold;
+  color: #757575;
+  margin-bottom: 10px;
+  margin-bottom: 20px;
+  margin-top: 10px;
 }
 
-.resume-cart-title{
-    font-size: 25px;
-    font-weight: bold;
-    color: #474747;
-    margin-bottom: 10px;
+.resume-cart-title {
+  font-size: 25px;
+  font-weight: bold;
+  color: #474747;
+  margin-bottom: 10px;
 }
 
-.resume-text{
-    font-size: 16px;
-    font-weight: 500;
-    color: #757575;
-    margin-bottom: 25px;
-    width: 450px;
+.resume-text {
+  font-size: 16px;
+  font-weight: 500;
+  color: #757575;
+  margin-bottom: 25px;
+  width: 450px;
 }
-.resume-btn{
-    text-align: center;
+.resume-btn {
+  text-align: center;
 }
 /* A summary of My Resume Section End //////////////*/
 
 /* Footer Section Start //////////////*/
 
 footer {
-    background-color: #FFF8F3;
-    margin-top: 123px;
-    padding-top: 120px;
-    padding-bottom: 120px;
+  background-color: #fff8f3;
+  margin-top: 123px;
+  padding-top: 120px;
+  padding-bottom: 120px;
 }
 
-.footer{
-    display:flex; 
-    justify-content: space-between;
+.footer {
+  display: flex;
+  justify-content: space-between;
 }
 
-
-.footer-text{
-font-size: 16px;
-font-weight: 500;
-color: #474747;
-width: 500px;
-margin-top: 20px;
-margin-bottom: 30px;
+.footer-text {
+  font-size: 16px;
+  font-weight: 500;
+  color: #474747;
+  width: 500px;
+  margin-top: 20px;
+  margin-bottom: 30px;
 }
 
-.footer-icon{
-    display: flex;
-    gap: 24px;
+.footer-icon {
+  display: flex;
+  gap: 24px;
 }
 
-form{
-    margin-top: 20px;
-    display: flex;
-    flex-direction: column;
-    gap: 0px;
+form {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 0px;
 }
 
-input{
-    padding: 18px 300px 18px 30px;
-    border: none;
+input {
+  padding: 18px 300px 18px 30px;
+  border: none;
 }
 
-textarea{
-    height: 170px;
-    border: none;
+textarea {
+  height: 170px;
+  border: none;
 }
 /* Footer Section End //////////////*/
+
+.hide {
+  display: none;
+}
+
+/* Mobile responsibe */
+@media screen and (max-width: 576px) {
+  .title {
+    font-weight: bold;
+    font-size: 40px;
+    color: #181818;
+  }
+  /* body Text */
+  .text {
+    font-size: 16px;
+    font-weight: 500;
+    color: #757575;
+  }
+  .header {
+    background-image: none;
+    padding: 5px 10px;
+  }
+  .navbar {
+    margin-top: 10px;
+    margin-bottom: 60px;
+  }
+  .nab-li li {
+    display: none;
+  }
+  .mary {
+    font-size: 30px;
+  }
+  .hero {
+    flex-direction: column;
+  }
+  .header-content {
+    width: 100%;
+  }
+  .hero-btns button {
+    font-size: small;
+    padding: 15px 18px;
+  }
+  .hero-img {
+    width: 100%;
+    margin-top: 20px;
+  }
+}
