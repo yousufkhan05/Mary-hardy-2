@@ -88,7 +88,8 @@
   background-repeat: no-repeat;
   background-position:
     right bottom,
-    left center;
+    left center
+  ;
 }
 
 /* Navbar Flex Alignment */
@@ -359,9 +360,7 @@ textarea {
 /* Mobile responsibe */
 @media screen and (max-width: 576px) {
   .title {
-    font-weight: bold;
     font-size: 40px;
-    color: #181818;
   }
   /* body Text */
   .text {
@@ -394,7 +393,47 @@ textarea {
     padding: 15px 18px;
   }
   .hero-img {
+    width: 80%;
+    margin-top: 20px;
+  }
+}
+
+
+/* tablet responsibe */
+@media screen and (min-width: 576px) and (max-width: 1024px) {
+  .title {
+    font-size: 40px;
+  }
+  /* body Text */
+  .text {
+    font-size: 16px;
+  }
+  .header {
+    background-image: none;
+    padding: 5px 20px;
+  }
+  .navbar {
+    margin-top: 10px;
+    margin-bottom: 60px;
+  }
+  .hero{
+    gap: 20px;
+  }
+  .mary {
+    font-size: 30px;
+  }
+ 
+  .header-content {
+    width: 100%;
+  }
+  .hero-btns button {
+    font-size: 15px;
+    padding: 15px 22px;
+   
+  }
+  .hero-img {
     width: 100%;
     margin-top: 20px;
   }
+  
 }
